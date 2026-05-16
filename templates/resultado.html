@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Resultado</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/estilos.css') }}">
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <h1>Resultado</h1>
+
+    {% if promedio %}
+        <p>Promedio: {{ promedio }}</p>
+        <p>Asistencia: {{ asistencia }}%</p>
+        <p>Estado: {{ estado }}</p>
+    {% endif %}
+
+    {% if nombre %}
+        <p>Nombre con más letras: {{ nombre }}</p>
+        <p>Cantidad de letras: {{ largo }}</p>
+    {% endif %}
+
+    <a class="boton" href="/">
+        Volver al menú
+    </a>
+
+</div>
+
+</body>
+</html>
